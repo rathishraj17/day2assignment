@@ -1,0 +1,70 @@
+1. Get 3 floating numbers from user like for eg a,b,c. Multiply a & b and then divide it by c. Print the result.
+
+
+package Newproject;
+
+import java.util.Scanner;
+
+public class demo1 {
+
+	public static void main(String[] args) {
+		
+		Scanner scan = new Scanner(System.in);
+		
+		System.out.print("Enter a: ");
+		float a = scan.nextFloat();
+				
+		System.out.println("Enter b: ");
+		float b = scan.nextFloat();
+		
+		System.out.println("Enter c: ");
+		float c = scan.nextFloat();
+		
+		
+		float ABC = (a*b / c);
+		System.out.print("Total: "+ ABC);
+		scan.close();
+
+	}
+
+}
+
+Output:
+Enter a: 10
+Enter b: 
+20
+Enter c: 
+30
+Total: 6.6666665
+
+2. Compare 2 numbers using >= and <= operators. Print the result.
+
+package Newproject;
+
+import java.util.Scanner;
+
+public class Day2 {
+
+	public static void main(String[] args) {
+		Scanner compare = new Scanner(System.in);
+		
+		System.out.print("Enter first number: ");
+        int a = compare.nextInt();
+
+        System.out.print("Enter second number: ");
+        int b = compare.nextInt();
+
+        System.out.println("a >= b : " + (a >= b));
+        System.out.println("a <= b : " + (a <= b));
+        
+        compare.close();
+
+	}
+
+}
+
+Output:
+Enter first number: 15
+Enter second number: 30
+a >= b : false
+a <= b : true
